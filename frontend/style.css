@@ -1,0 +1,48 @@
+body{
+    text-align: center;
+    color: #ffffff;
+    background-color: #9b7866;
+    font-family: Tahoma;
+    font-size: 1.25rem;
+}
+
+.h1{
+    size: 1.4rem;
+}
+
+input{
+    background-color: #000000;
+    color: #9bff97;
+    font-family: Tahoma;
+    size: 1.25rem;
+    text-align: center;
+    border-radius: 10px;
+}
+
+select{
+    background-color: #000000;
+    color: #9bff97;
+    font-family: Tahoma;
+    size: 1.25rem;
+    padding-right: 55px;
+    padding-left: 55px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border-radius: 10px;
+}
+
+option{
+    background-color: #000000;
+    color: #9bff97;
+    font-family: Tahoma;
+    size: 1.25rem;
+}
+
+button{
+    background-color: #000000;
+    color: #9bff97;
+    font-family: Tahoma;
+    size: 1.25rem;
+    border-radius: 10px;
+    padding: 5px;
+}
